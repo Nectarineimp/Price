@@ -1,0 +1,18 @@
+[project]
+name = "price"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "Nectarine Imp",email = "your-number+Nectarineimp@users.noreply.github.com"}
+]
+requires-python = ">=3.14"
+dependencies = [
+    "pandas (>=3.0.5,<4.0.0)",
+    "scipy (>=1.18.0,<2.0.0)",
+    "openpyxl (>=3.1.5,<4.0.0)"
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
